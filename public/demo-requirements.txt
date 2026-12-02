@@ -1,0 +1,11 @@
+## Functional requirements
+REQ-001: When a customer submits a payment, the payment service shall return the payment status within 2 seconds.
+REQ-002: The interface shall be easy to use.
+REQ-003: The service shall provide reliable response times.
+REQ-004: If a payment fails, the system shall retry once and notify the customer with an error code.
+REQ-005: The customer shall view invoices for the selected account.
+REQ-006: The client shall view invoice history for the selected account.
+
+## Configuration requirements
+REQ-007: The session timeout shall be exactly 10 minutes.
+REQ-008: The session timeout shall be exactly 20 minutes.

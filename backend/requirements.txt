@@ -1,0 +1,15 @@
+alembic>=1.14,<2
+fastapi>=0.115,<1
+httpx>=0.28,<1
+pillow>=10,<13
+PyMuPDF>=1.24,<2
+python-docx>=1.1,<2
+python-multipart>=0.0.20,<1
+reportlab>=4.2,<5
+pypdf>=5.0,<7
+rapidocr-onnxruntime>=1.4,<2
+psycopg[binary]>=3.2,<4
+pydantic-settings>=2.7,<3
+pytest>=8.3,<9
+sqlalchemy>=2.0,<3
+uvicorn[standard]>=0.34,<1
